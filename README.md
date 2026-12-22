@@ -21,23 +21,23 @@ I build backend systems and LLM applications, mainly retrieval-augmented generat
 
 ## Selected projects
 
-**[ContentForge AI](https://github.com/mkhalidbagha/ContentForge-AI)** (public code)
+**[ContentForge AI](https://github.com/mkhalidbagha/ContentForge-AI)** 
 Generates blog and social media posts from YouTube, audio, video and PDF sources, using a LangGraph agent workflow.
 Python, LangGraph, OpenAI API, Gradio
 
-**Flights API Core** (AeroGlobe, private code)
+**Flights API Core** 
 Integration layer that gives different airline APIs one common interface, with asynchronous fare search and booking.
 Django, Django REST Framework, Celery, GCP
 
-**AI Academic Assistant** (Edloop, private code)
+**AI Academic Assistant** (Edloop)
 Study assistant that works with text, images and voice.
 FastAPI, LangChain, RAG
 
-**Talk2Data** (private code)
+**Talk2Data** 
 Lets non-technical users query a database in plain language and receive structured reports.
 FastAPI, LangChain, PostgreSQL
 
-**PromptPay** (private code)
+**PromptPay** 
 Multi-agent banking assistant that recognises user requests, routes transactions and answers financial questions.
 FastAPI, LangGraph, Gemini 2.5 Pro
 
