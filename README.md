@@ -4,8 +4,8 @@
 
 I build backend systems and LLM applications, mainly retrieval-augmented generation (RAG), multi-agent workflows and API integrations.
 
-- **Location:** Karachi, Pakistan. Relocating to Paderborn, Germany in February 2027
-- **Studies:** M.Sc. Computer Science, Paderborn University, starting February 2027
+- **Location:** Paderborn, Germany 
+- **Studies:** M.Sc. Computer Science, Paderborn University
 - **Looking for:** full-time roles in Germany in AI, backend or cloud engineering. Also open to Werkstudent positions
 - **Languages:** Urdu (native), English (B2, IELTS), German (learning, preparing for Goethe B1)
 
