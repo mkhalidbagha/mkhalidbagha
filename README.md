@@ -15,9 +15,9 @@ I build backend systems and LLM applications, mainly retrieval-augmented generat
 
 | Period | Role | Company | Focus |
 |---|---|---|---|
-| 2025 – present | Software Engineer | AeroGlobe Pvt Ltd | Airline booking systems with Django, Celery and GCP |
-| 2025 – present | Lead AI Developer | Edloop | AI academic assistants with RAG, LangChain and multimodal models |
-| 2023 – 2025 | Data Scientist | Adesk Solutions | Analytics, dashboards and reporting |
+| Apr 2025 – present | Software Engineer | AeroGlobe Pvt Ltd | Airline booking systems with Django, Celery and GCP |
+| Nov 2025 – May 2026 | Lead AI Developer | Edloop | AI academic assistants with RAG, LangChain and multimodal models |
+| Jan 2024 – Dec 2024 | Data Scientist | Adesk Solutions | Analytics, dashboards and reporting |
 
 ## Selected projects
 
